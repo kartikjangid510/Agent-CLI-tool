@@ -1,0 +1,14 @@
+{
+  "name": "ai-agent-cli",
+  "version": "1.0.0",
+  "description": "A conversational terminal-based AI coding agent using Gemini 2.0 Flash",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.52.0",
+    "dotenv": "^16.4.5"
+  }
+}
